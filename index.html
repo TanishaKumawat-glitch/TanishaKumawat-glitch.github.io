@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tanisha Kumawat | Portfolio</title>
+<meta name="claude:search" content="Personal portfolio of Tanisha Kumawat, an AI and Data Science student. It shows projects, internships, skills, education and contact links on a single scrolling page with a light, plain layout and a dark mode.">
+<style>
+:root{--bg:#f7f8f6;--fg:#16201d;--mut:#596560;--line:#d5dcd8;--acc:#0b6b5d}
+@media (prefers-color-scheme:dark){:root{--bg:#101614;--fg:#e6ece9;--mut:#9aa8a2;--line:#27332f;--acc:#5fc4b0}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:860px;margin:auto;padding:0 22px 60px}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.2;margin:0}
+a{color:var(--acc);text-underline-offset:3px}
+p{margin:.4em 0}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main>
+<style>
+nav{display:flex;gap:20px;flex-wrap:wrap;padding:18px 0;border-bottom:1px solid var(--line);font-size:.92rem}
+header{padding:56px 0 40px}
+h1{font-size:clamp(2.3rem,7vw,3.6rem)}
+.role{font-size:1.15rem;max-width:36em;margin-top:14px}
+.links{display:flex;gap:20px;flex-wrap:wrap;margin-top:18px}
+</style>
+<nav><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+<header>
+<h1>Tanisha Kumawat</h1>
+<p class="role">Final-year B.Tech student in Artificial Intelligence and Data Science in Jaipur. I work with Python, SQL and spatial data, and I built a data pipeline for a flood-risk decision-support system.</p>
+<div class="links"><a href="https://github.com/TanishaKumawat-glitch">GitHub</a><a href="https://linkedin.com/in/tanishakumawat">LinkedIn</a><a href="mailto:tanishakumawat677@gmail.com">tanishakumawat677@gmail.com</a></div>
+</header>
+<style>
+section{padding:34px 0;border-top:1px solid var(--line)}
+h2{font-size:1.6rem;margin-bottom:22px}
+h3{font-size:1.2rem}
+.item{margin-bottom:30px}
+.meta{color:var(--mut);font-size:.9rem}
+ul{padding-left:18px;margin:.5em 0}
+.feature{border-left:4px solid var(--acc);padding-left:18px}
+.facts{display:flex;flex-wrap:wrap;gap:36px;margin:16px 0 4px}
+.facts b{display:block;font:2rem Georgia,serif;color:var(--acc)}
+.facts span{font-size:.88rem;color:var(--mut)}
+</style>
+<section id="projects">
+<h2>Projects</h2>
+<article class="item feature">
+<h3>Flood Risk Analysis and Decision Support System</h3>
+<p class="meta">Mal Subdivision, West Bengal · Jul to Sep 2026 · QGIS, Python, Excel</p>
+<p>Which villages and facilities are exposed when rainfall rises? I combined rainfall data with map layers to assess settlement exposure.</p>
+<div class="facts"><div><b>3</b><span>administrative blocks: Mal, Matiali, Nagrakata</span></div><div><b>F25–F250</b><span>flood scenarios compared</span></div></div>
+<ul>
+<li>Preprocessed rainfall datasets in Python and ran raster and vector overlay analysis in QGIS.</li>
+<li>Validated flood simulation outputs against historical events using CWC and ISRO/NRSC data.</li>
+<li>Built an Excel decision-support matrix to quantify flood-risk area across rainfall scenarios.</li>
+</ul>
+</article>
+<article class="item">
+<h3>Flood Risk Settlement API</h3>
+<p class="meta">Python, Django REST Framework</p>
+<p>A REST API for flood-risk settlement exposure data.</p>
+</article>
+<article class="item">
+<h3>Customer Segmentation and Sales Dashboard</h3>
+<p class="meta">Oct to Nov 2025 · Python, Pandas, Scikit-learn, Matplotlib, Streamlit</p>
+<p>Cleaned 5,000+ transaction records, segmented customers with K-Means and built a Streamlit dashboard of KPIs for each segment.</p>
+</article>
+<article class="item">
+<h3>Netflix Data Analytics</h3>
+<p>A data analysis project. Code is on my <a href="https://github.com/TanishaKumawat-glitch">GitHub</a>.</p>
+</article>
+</section>
+<section id="experience">
+<h2>Experience</h2>
+<article class="item">
+<h3>Geospatial Data Pipeline Engineer</h3>
+<p class="meta">SDO Office, Mal, Jalpaiguri (Govt. of West Bengal) · 45-day online internship, 2026</p>
+<p>Built the geospatial data pipeline for a flood-risk decision-support system as part of an intern team.</p>
+</article>
+<article class="item">
+<h3>C/C++ Programming Intern</h3>
+<p class="meta">Cognifyz Technologies, remote · Jun to Aug 2024</p>
+<p>Developed, tested and debugged C/C++ programs.</p>
+</article>
+</section>
+<style>
+dl{display:grid;grid-template-columns:190px 1fr;gap:10px 18px;margin:0}
+dt{font-weight:600}dd{margin:0}
+@media (max-width:560px){dl{grid-template-columns:1fr;gap:0}dd{margin-bottom:12px}}
+</style>
+<section id="skills">
+<h2>Skills</h2>
+<dl>
+<dt>Languages</dt><dd>Python, C, C++, SQL</dd>
+<dt>Backend</dt><dd>Django REST Framework, REST APIs</dd>
+<dt>Data</dt><dd>Pandas, NumPy, Scikit-learn, EDA, data cleaning and validation, Excel</dd>
+<dt>Geospatial</dt><dd>QGIS, raster and vector analysis, CRS reprojection, GeoJSON, Overpass Turbo</dd>
+<dt>Databases</dt><dd>MySQL, SQLite</dd>
+<dt>Fundamentals</dt><dd>Data structures and algorithms, OOP, DBMS, operating systems</dd>
+</dl>
+</section>
+<section id="education">
+<h2>Education and certifications</h2>
+<p><b>Arya College of Engineering, Jaipur</b><br>B.Tech, Artificial Intelligence and Data Science, 2023 to present · CGPA 9.5</p>
+<ul>
+<li>Oracle Cloud Infrastructure AI Foundations Associate (2026)</li>
+<li>Databricks Accredited Generative AI Fundamentals (2026)</li>
+<li>IBM Data Science Professional Certificate (2025)</li>
+<li>Deloitte Data Analytics Job Simulation, Forage (2025)</li>
+</ul>
+</section>
+<section id="contact">
+<h2>Contact</h2>
+<p>Email me at <a href="mailto:tanishakumawat677@gmail.com">tanishakumawat677@gmail.com</a>.</p>
+</section>
+</main>
+</body>
+</html>
